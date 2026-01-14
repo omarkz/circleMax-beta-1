@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en" class="bg-black text-white">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LUXE STREAM</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Manrope:wght@200;300;400;600&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Manrope', 'sans-serif'],
+              serif: ['Cinzel', 'serif'],
+            },
+            colors: {
+              glass: 'rgba(255, 255, 255, 0.03)',
+              'glass-hover': 'rgba(255, 255, 255, 0.08)',
+              'luxe-border': 'rgba(255, 255, 255, 0.1)',
+            },
+            keyframes: {
+                slideRight: {
+                    '0%': { transform: 'translateX(-5%)', opacity: '0' },
+                    '100%': { transform: 'translateX(0)', opacity: '0.6' },
+                }
+            },
+            animation: {
+                slideRight: 'slideRight 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      :root {
+        --color-accent-rgb: 255, 255, 255;
+        --color-purple-silver: 130, 120, 255; /* Reverted to #8278ff for Flares */
+      }
+      /* Hide scrollbar for Chrome, Safari and Opera */
+      .no-scrollbar::-webkit-scrollbar {
+          display: none;
+      }
+      /* Hide scrollbar for IE, Edge and Firefox */
+      .no-scrollbar {
+          -ms-overflow-style: none;  /* IE and Edge */
+          scrollbar-width: none;  /* Firefox */
+      }
+
+      /* High-Performance Scroll Optimization 
+         Disables pointer events on children while scrolling to prevent 
+         janky hover effects and expensive repaints.
+         Only applies to devices that support hover (Mouse) to avoid blocking touch scrolls if implemented incorrectly.
+      */
+      @media (hover: hover) {
+        .is-scrolling > * {
+          pointer-events: none !important;
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
