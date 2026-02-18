@@ -242,7 +242,7 @@ export const VideoPlayer: React.FC<VideoPlayerProps> = ({
     useEffect(() => {
         const params = new URLSearchParams({
             autoPlay: 'true', title: 'false', poster: 'true', theme: 'E13EFF',
-            hideServer: 'true', chromecast: 'false',
+            hideServer: 'false', chromecast: 'false',
         });
         let baseUrl = "";
         if (isTv) {
